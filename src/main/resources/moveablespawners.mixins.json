@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.zanpro.moveablespawners.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "SpawnerExperienceMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

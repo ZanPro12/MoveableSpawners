@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "moveablespawners",
+  "version": "${version}",
+  "name": "Moveable Spawners",
+  "description": "Simple mod to allow the moving of vanilla mob spawners with the silk touch enhancement using a diamond or netherite pickaxe.",
+  "authors": [
+    "ZanPro"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.zanpro.moveablespawners.MoveableSpawners"
+    ]
+  },
+  "mixins": [
+    "moveablespawners.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "fabric-api": "*",
+    "minecraft": ">=26.2",
+    "java": ">=25"
+  }
+}
